@@ -1,0 +1,128 @@
+/* Estilos do Admin */
+.cdap-stats-box {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.cdap-stat-item {
+    text-align: center;
+}
+
+.cdap-stat-number {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.cdap-stat-number--positive {
+    color: #00a650;
+}
+
+.cdap-stat-number--negative {
+    color: #e74c3c;
+}
+
+.cdap-stat-label {
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.cdap-progress-bar {
+    height: 8px;
+    background: #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.cdap-progress-bar__fill {
+    height: 100%;
+    background: #00a650;
+    transition: width 0.3s ease;
+}
+
+.cdap-stats-total {
+    font-size: 0.85rem;
+    color: #666;
+    margin: 0;
+}
+
+.cdap-no-data {
+    color: #999;
+    font-style: italic;
+}
+
+/* Dashboard de relatórios */
+.cdap-dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.cdap-stat-card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.cdap-stat-card h3 {
+    margin: 0 0 15px 0;
+    font-size: 1rem;
+    color: #666;
+}
+
+.cdap-big-number {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.cdap-big-number--positive {
+    color: #00a650;
+}
+
+.cdap-big-number--negative {
+    color: #e74c3c;
+}
+
+.cdap-reports-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+@media (max-width: 782px) {
+    .cdap-dashboard-stats,
+    .cdap-reports-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.cdap-report-section {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.cdap-report-section h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Color picker */
+.cdap-color-picker {
+    width: 60px;
+    height: 30px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
